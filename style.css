@@ -1,0 +1,492 @@
+/************************************ Reset *******************************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/************************************ webfonte **********************************/
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cormorant-garamond-h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+/************************************** Farver  **********************************/
+
+.lysegrøn {
+  color: #e4dece;
+}
+.baggrundsfarve {
+  color: #faf0e6;
+}
+
+.knapfarve {
+  color: #f8f4e8;
+}
+
+.mørkegrøn {
+  color: #85845a;
+}
+.lysegrå {
+  color: #e4dece;
+}
+
+/******************************** mobilsite ********************************/
+
+/***************************** Header ********************************/
+
+header {
+  position: sticky; /*så den sidder fast*/
+  top: 0; /*den sticker fra top 0*/
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* kune lykkes da jeg har tre elementer som der så kan komme lige meget space between*/
+  padding: 20px;
+  background-color: #faf0e6;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.logo {
+  width: 100px; /* størrelsen på logoet*/
+  height: auto;
+}
+
+.ikoner {
+  display: flex;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+/**************** Menu ****************************/
+
+.menu {
+  display: none;
+  list-style: none;
+}
+
+.menu li {
+  margin: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #333333;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #85845a;
+}
+
+/******************************** Burger menu **************************/
+
+.burger {
+  /*størrelsen på burgermenuikonet*/
+  width: 30px;
+  height: 20px;
+  cursor: pointer; /*musen bliver til en hånd*/
+}
+
+.burger .line {
+  /* stregerne der danner ikonet*/
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #333333;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+
+.burger {
+  /*gør at der ikke er kant og baggrund på ikonet*/
+  display: block;
+  background-color: transparent;
+  border: 0;
+}
+/* gør at krydset folder sig ud samt hastigheden på det*/
+.burger.active .line:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+  transition: 0.2s linear;
+}
+
+.burger.active .line:nth-child(2) {
+  opacity: 0;
+  transition: 0.15s linear;
+}
+
+.burger.active .line:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+  transition: 0.2s linear;
+}
+/*selve menuboksen der folder sig ud*/
+nav.active .menu {
+  display: block;
+  background-color: #fbf0e6;
+  position: absolute;
+  top: 130px; /* hvor langt nede skal starte. har skubbet under logo*/
+  left: 0px; /*skal fylde hele siden*/
+  border: 0.5px solid black;
+
+  width: 100%; /* mindre boks */
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+nav.active .menu li {
+  margin: 10px 20px;
+}
+
+nav.active .menu a {
+  font-size: 20px;
+}
+
+/*********************************** Headings og undertekster**************************/
+
+h1 {
+  color: black;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 48px;
+  margin-block: 8%;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  hyphens: auto;
+  text-align: center;
+}
+
+h2 {
+  color: black;
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  hyphens: auto;
+  font-size: 26px;
+  text-align: center;
+}
+
+h3 {
+  color: black;
+  font-family: "Lato", sans-serif;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+}
+
+p {
+  max-width: 65ch;
+  font-family: "Lato", sans-serif;
+  letter-spacing: 0.1em;
+  color: black;
+  font-size: 1.2rem;
+  line-height: 40px;
+  font-weight: 400;
+}
+
+/************ body *******************/
+
+body {
+  background-color: #faf0e6;
+  margin-inline: auto;
+}
+
+/**************************************** Footer **************************/
+
+footer {
+  background-color: white;
+  text-align: center; /*rykker boksen i midten*/
+  border: 0.5px solid black;
+  position: sticky;
+  bottom: 0;
+}
+.testknap {
+  display: inline-block;
+  width: 26%;
+  padding: 10px;
+  margin-block: 20px;
+  border: 2px solid #e4dece; /*kant på boksen*/
+  background-color: #f8f4e8;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  color: #72714d;
+  font-family: "Lato", sans-serif;
+  font-size: 14px;
+  text-decoration: none;
+  letter-spacing: 3px;
+
+  /*sætter hovereffekt på min footer-knap*/
+}
+.testknap:hover {
+  background-color: #e4dece;
+}
+
+/************************************************ forside ***********************************/
+
+.heroknap {
+  display: inline-block;
+  width: 394px;
+  height: 72px;
+  padding: 14px;
+  margin-block: 156px;
+  border: 2px solid #e4dece; /*kant på boksen*/
+  background-color: #f8f4e8;
+  box-shadow: 12px 15px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  color: #85845a;
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-size: 32px;
+  text-decoration: none;
+  letter-spacing: 0.1em;
+
+  /*sætter hovereffekt på min hero-knap*/
+}
+.heroknap:hover {
+  background-color: #e4dece;
+}
+
+.hero h1 {
+  margin-top: -79px;
+}
+.galleri h3 {
+  color: white;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0.1em;
+}
+
+.galleri a {
+  color: white;
+  font-size: 30px;
+  text-align: center;
+  text-decoration: none;
+  font-family: "Lato", sans-serif;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+}
+
+.hero p {
+  color: rgba(255, 255, 255, 0.876);
+  margin-top: -110px;
+  font-size: 16px;
+  font-weight: 300;
+}
+.forsidep {
+  margin-bottom: 40px;
+}
+.galleri {
+  margin-inline: 20px;
+}
+
+/******************* hover effekt lily ****************/
+.galleri .grid_1-1 {
+  position: relative;
+  margin: 10px;
+  overflow: hidden;
+}
+
+.galleri img {
+  width: 100%;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.galleri h3,
+.galleri a {
+  position: absolute;
+  align-items: center;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.galleri .grid_1-1::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.galleri .grid_1-1:hover img {
+  transform: scale(1.08);
+}
+
+.galleri .grid_1-1:hover::after {
+  opacity: 1;
+}
+
+/**************************************/
+
+/*********************************** s.2 yogatyper ********************************/
+
+/* billede til yogatyper */
+.typegrid_1-1 img {
+  gap: 20px;
+  max-width: 80%;
+  height: auto;
+  align-items: stretch;
+  object-fit: cover;
+  margin-top: 60px;
+  margin-bottom: 100px;
+  margin-left: 40px;
+  margin-right: 40px;
+}
+/* overskrifterne skal ligge til venstre på denne side*/
+.typegrid_1-1 h2 {
+  text-align: left;
+  margin-bottom: 100px;
+}
+
+.typegrid_1-1 div {
+  margin-top: 60px;
+  margin-bottom: 80px;
+}
+/* margen på hele siden*/
+.yogastilartermain {
+  margin-inline: 50px;
+}
+
+/*box med sektionsliste af yogatyper */
+
+.sektionliste {
+  background-color: #e4dece;
+  max-width: 80%;
+  height: 400px;
+  line-height: 40px;
+  letter-spacing: 0.1em;
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-size: 20px;
+  color: black;
+  margin-left: 40px;
+}
+
+.sektionliste h3 {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 60px;
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-size: 28px;
+}
+
+.sektionliste a {
+  text-decoration: none;
+  color: black;
+}
+
+li {
+  margin-left: 80px;
+}
+.sektionliste li:hover {
+  color: #85845a;
+}
+.sektionliste a:hover {
+  color: #85845a;
+}
+
+/********************************** yoga studios ***********************************/
+
+/* brødkrummesti udseende*/
+.brødkrummesti {
+  margin-top: 30px;
+  margin-left: 20px;
+}
+.brødkrummesti a {
+  text-decoration: none;
+  color: black;
+  font-family: "Lato", sans-serif;
+  letter-spacing: 5px;
+  font-size: 14px;
+}
+
+.studiosgrid_1-1 {
+  margin-inline: 300px;
+}
+
+/* aktiver lokation box tekst udseende */
+.lokation button {
+  width: 50%;
+  height: 40%;
+  margin: 30px;
+}
+.lokation p {
+  line-height: 30px;
+  align-self: end;
+  margin: 30px;
+}
+.lokation h2 {
+  justify-self: left;
+  margin-left: 30px;
+}
+
+/* yogastudie galleriet udseende */
+.studier {
+  gap: 10px;
+  max-width: 1000%;
+  height: auto;
+  align-items: stretch;
+  object-fit: cover;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  margin-left: 40px;
+  margin-right: 40px;
+}
+
+/* sætter tekst med hvid baggrund i bunden af billederne vha position relative og absolute*/
+.grid_1-1-1-1-1 {
+  position: relative; /* Gør containeren til referencepunkt */
+  display: inline-block;
+}
+.studier a {
+  text-align: center;
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  hyphens: auto;
+  font-size: 24px;
+  text-decoration: none;
+  position: absolute; /* Absolut placering */
+  bottom: 0; /* Rykker teksten helt ned */
+  width: 100%;
+  color: rgb(0, 0, 0);
+  background: rgba(255, 255, 255, 0.6); /* Halvtransparent baggrund for læsbarhed */
+  padding: 20px 0px;
+  height: 40%;
+}
+
+.grid_1-1-1-1-1 {
+  opacity: 0.7;
+  border: 1px solid rgba(0, 0, 0, 0.549);
+}
+
+.grid_1-1-1-1-1:hover {
+  opacity: 1;
+}
+
+.side3h1 {
+  margin-top: 40px;
+  margin-bottom: 60px;
+}
